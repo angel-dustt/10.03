@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Header Files"><UniqueIdentifier>{90EA2AB3-8D94-4165-ADB9-A1A10C4D4252}</UniqueIdentifier></Filter>
+    <Filter Include="Source Files"><UniqueIdentifier>{B2B7FC72-FE46-409E-9A84-502FBB01CC22}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup><ClInclude Include="Animal.hpp"><Filter>Header Files</Filter></ClInclude></ItemGroup>
+  <ItemGroup><ClInclude Include="Dog.hpp"><Filter>Header Files</Filter></ClInclude></ItemGroup>
+  <ItemGroup><ClInclude Include="Cat.hpp"><Filter>Header Files</Filter></ClInclude></ItemGroup>
+  <ItemGroup><ClInclude Include="Bird.hpp"><Filter>Header Files</Filter></ClInclude></ItemGroup>
+  <ItemGroup><ClInclude Include="FlyingCat.hpp"><Filter>Header Files</Filter></ClInclude></ItemGroup>
+  <ItemGroup><ClCompile Include="Animal.cpp"><Filter>Source Files</Filter></ClCompile></ItemGroup>
+  <ItemGroup><ClCompile Include="Dog.cpp"><Filter>Source Files</Filter></ClCompile></ItemGroup>
+  <ItemGroup><ClCompile Include="Cat.cpp"><Filter>Source Files</Filter></ClCompile></ItemGroup>
+  <ItemGroup><ClCompile Include="Bird.cpp"><Filter>Source Files</Filter></ClCompile></ItemGroup>
+  <ItemGroup><ClCompile Include="FlyingCat.cpp"><Filter>Source Files</Filter></ClCompile></ItemGroup>
+  <ItemGroup><ClCompile Include="main.cpp"><Filter>Source Files</Filter></ClCompile></ItemGroup>
+</Project>
